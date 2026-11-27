@@ -1,2 +1,3 @@
-# starpackgroup-web
-starpackgroup.com brand website
+# starpackgroup.com
+
+StarPack brand website (static). Served by GitHub Pages.
