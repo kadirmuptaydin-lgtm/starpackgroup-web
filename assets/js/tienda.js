@@ -82,15 +82,15 @@ var PRODUCTOS = [
   "precio": 640
  },
  {
-  "sku": "X1-Marrón-9×16+1-8400",
-  "nombre": "Bolsa para chocolate de sellado trasero — Marrón 9×16+1 cm",
-  "img": IMG+"31/c53ce82d-b61a-41c5-b1a6-405ece3fd54a.jpg",
-  "desc": "Bolsa de sellado trasero para chocolates y barras.",
-  "medida": "9 × 16 cm + 1 cm",
+  "sku": "X1-Rojo-7×16+1-14000",
+  "nombre": "Bolsa para chocolate de sellado trasero — Rojo 7×16+1 cm",
+  "img": "/assets/img/bolsa-chocolate.jpg",
+  "desc": "Bolsa de sellado trasero para chocolates y barras, roja con diseño dorado de cacao.",
+  "medida": "7 × 16 cm + 1 cm",
   "material": "Laminado PET + VMPET (capa metalizada) + CPP",
-  "color": "Marrón",
-  "caja": 8400,
-  "precio": 980
+  "color": "Rojo con diseño dorado",
+  "caja": 14000,
+  "precio": 1500
  }
 ];
 function soles(n){return 'S/ '+n.toLocaleString('es-PE',{minimumFractionDigits:2,maximumFractionDigits:2})}
