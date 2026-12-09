@@ -88,7 +88,7 @@ form.f .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}fieldset{border:
 <script>
 (function(){var h='';PRODUCTOS.forEach(function(p,i){
 h+='<article class="card"><img src="'+p.img+'" alt="'+esc(p.nombre)+'" loading="lazy"><div class="cb">'+
-'<h3>'+esc(p.nombre)+'</h3><p class="sz">'+esc(p.desc)+'</p><ul>'+
+'<p class="pmeta" style="margin:0 0 4px">Foto referencial de la línea · color del producto: '+esc(p.color)+'</p><h3>'+esc(p.nombre)+'</h3><p class="sz">'+esc(p.desc)+'</p><ul>'+
 '<li>Medida: '+esc(p.medida)+'</li><li>Material: '+esc(p.material)+'</li><li>Color: '+esc(p.color)+'</li><li>Unidades por caja: '+p.caja.toLocaleString('es-PE')+'</li></ul>'+
 '<p class="price">'+soles(p.precio)+' <small>+ IGV / caja</small></p>'+
 '<p class="pmeta">'+soles(conIgv(p.precio))+' con IGV por caja</p>'+
